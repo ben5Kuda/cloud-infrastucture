@@ -1,0 +1,54 @@
+{
+    "nodegroup": {
+        "nodegroupName": "my-eks-cluster-node-group",
+        "nodegroupArn": "arn:aws:eks:eu-west-1:267046290838:nodegroup/my-eks-cluster/my-eks-cluster-node-group/52cd4665-6b2b-cf11-6677-eed20e95044d",
+        "clusterName": "my-eks-cluster",
+        "version": "1.29",
+        "releaseVersion": "1.29.15-20251112",
+        "createdAt": "2025-11-16T15:11:36.222000+02:00",
+        "modifiedAt": "2025-11-16T15:44:48.314000+02:00",
+        "status": "CREATE_FAILED",
+        "capacityType": "ON_DEMAND",
+        "scalingConfig": {
+            "minSize": 1,
+            "maxSize": 3,
+            "desiredSize": 2
+        },
+        "instanceTypes": [
+            "t3.micro"
+        ],
+        "subnets": [
+            "subnet-058eaefcd2fc74f48",
+            "subnet-0b1e121e8f6eae68b"
+        ],
+        "amiType": "AL2_x86_64",
+        "nodeRole": "arn:aws:iam::267046290838:role/my-eks-cluster-eks-node-role",
+        "resources": {
+            "autoScalingGroups": [
+                {
+                    "name": "eks-my-eks-cluster-node-group-52cd4665-6b2b-cf11-6677-eed20e95044d"
+                }
+            ]
+        },
+        "diskSize": 50,
+        "health": {
+            "issues": [
+                {
+                    "code": "NodeCreationFailure",
+                    "message": "Instances failed to join the kubernetes cluster",
+                    "resourceIds": [
+                        "i-064d98a8722fdf9a1",
+                        "i-0f046c89e8770e772"
+                    ]
+                }
+            ]
+        },
+        "updateConfig": {
+            "maxUnavailable": 1
+        },
+        "tags": {
+            "Env": "prod",
+            "Project": "my-eks-cluster"
+        }
+    }
+}

@@ -1,0 +1,366 @@
+{
+    "Reservations": [
+        {
+            "ReservationId": "r-02b164b6d75b30271",
+            "OwnerId": "267046290838",
+            "RequesterId": "298565763356",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/xvda",
+                            "Ebs": {
+                                "AttachTime": "2025-11-16T13:12:16+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-0ca22e4fa7ba72b61"
+                            }
+                        }
+                    ],
+                    "ClientToken": "fleet-80bf212d-3f24-641e-ae3a-8d22138dfce9-0",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "IamInstanceProfile": {
+                        "Arn": "arn:aws:iam::267046290838:instance-profile/eks-52cd4665-6b2b-cf11-6677-eed20e95044d",
+                        "Id": "AIPAT4LJTAWLANMDMXMLD"
+                    },
+                    "NetworkInterfaces": [
+                        {
+                            "Attachment": {
+                                "AttachTime": "2025-11-16T13:12:15+00:00",
+                                "AttachmentId": "eni-attach-0c5eaf1cc2d4a8d7f",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-00103626b51ce94aa",
+                                    "GroupName": "eks-cluster-sg-my-eks-cluster-735157785"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "06:1a:85:9e:40:57",
+                            "NetworkInterfaceId": "eni-036196de76532e789",
+                            "OwnerId": "267046290838",
+                            "PrivateIpAddress": "10.0.2.91",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Primary": true,
+                                    "PrivateIpAddress": "10.0.2.91"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-0b1e121e8f6eae68b",
+                            "VpcId": "vpc-006ae52e29feb4c03",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/xvda",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-00103626b51ce94aa",
+                            "GroupName": "eks-cluster-sg-my-eks-cluster-735157785"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "aws:ec2launchtemplate:version",
+                            "Value": "1"
+                        },
+                        {
+                            "Key": "aws:autoscaling:groupName",
+                            "Value": "eks-my-eks-cluster-node-group-52cd4665-6b2b-cf11-6677-eed20e95044d"
+                        },
+                        {
+                            "Key": "eks:nodegroup-name",
+                            "Value": "my-eks-cluster-node-group"
+                        },
+                        {
+                            "Key": "k8s.io/cluster-autoscaler/my-eks-cluster",
+                            "Value": "owned"
+                        },
+                        {
+                            "Key": "eks:cluster-name",
+                            "Value": "my-eks-cluster"
+                        },
+                        {
+                            "Key": "k8s.io/cluster-autoscaler/enabled",
+                            "Value": "true"
+                        },
+                        {
+                            "Key": "kubernetes.io/cluster/my-eks-cluster",
+                            "Value": "owned"
+                        },
+                        {
+                            "Key": "aws:ec2:fleet-id",
+                            "Value": "fleet-80bf212d-3f24-641e-ae3a-8d22138dfce9"
+                        },
+                        {
+                            "Key": "aws:ec2launchtemplate:id",
+                            "Value": "lt-03645d0f01295e44d"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 1,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "optional",
+                        "HttpPutResponseHopLimit": 2,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2025-11-16T13:12:15+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "legacy-bios",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false
+                    },
+                    "InstanceId": "i-064d98a8722fdf9a1",
+                    "ImageId": "ami-047a86876f9757e82",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "PrivateDnsName": "ip-10-0-2-91.eu-west-1.compute.internal",
+                    "PublicDnsName": "",
+                    "StateTransitionReason": "",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "t3.micro",
+                    "LaunchTime": "2025-11-16T13:12:15+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "euw1-az2",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "eu-west-1a"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-0b1e121e8f6eae68b",
+                    "VpcId": "vpc-006ae52e29feb4c03",
+                    "PrivateIpAddress": "10.0.2.91"
+                }
+            ]
+        },
+        {
+            "ReservationId": "r-083548aa2151ed708",
+            "OwnerId": "267046290838",
+            "RequesterId": "298565763356",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/xvda",
+                            "Ebs": {
+                                "AttachTime": "2025-11-16T13:12:16+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-09303364be14baa5f"
+                            }
+                        }
+                    ],
+                    "ClientToken": "fleet-80acaa0d-6dbd-c9b4-a630-8428764daf54-0",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "IamInstanceProfile": {
+                        "Arn": "arn:aws:iam::267046290838:instance-profile/eks-52cd4665-6b2b-cf11-6677-eed20e95044d",
+                        "Id": "AIPAT4LJTAWLANMDMXMLD"
+                    },
+                    "NetworkInterfaces": [
+                        {
+                            "Attachment": {
+                                "AttachTime": "2025-11-16T13:12:15+00:00",
+                                "AttachmentId": "eni-attach-0b049a8c453b65c91",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-00103626b51ce94aa",
+                                    "GroupName": "eks-cluster-sg-my-eks-cluster-735157785"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "0a:ef:33:01:38:9d",
+                            "NetworkInterfaceId": "eni-084198608ed224f63",
+                            "OwnerId": "267046290838",
+                            "PrivateIpAddress": "10.0.3.58",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Primary": true,
+                                    "PrivateIpAddress": "10.0.3.58"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-058eaefcd2fc74f48",
+                            "VpcId": "vpc-006ae52e29feb4c03",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/xvda",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-00103626b51ce94aa",
+                            "GroupName": "eks-cluster-sg-my-eks-cluster-735157785"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "eks:nodegroup-name",
+                            "Value": "my-eks-cluster-node-group"
+                        },
+                        {
+                            "Key": "aws:ec2launchtemplate:version",
+                            "Value": "1"
+                        },
+                        {
+                            "Key": "aws:ec2:fleet-id",
+                            "Value": "fleet-80acaa0d-6dbd-c9b4-a630-8428764daf54"
+                        },
+                        {
+                            "Key": "eks:cluster-name",
+                            "Value": "my-eks-cluster"
+                        },
+                        {
+                            "Key": "aws:ec2launchtemplate:id",
+                            "Value": "lt-03645d0f01295e44d"
+                        },
+                        {
+                            "Key": "k8s.io/cluster-autoscaler/enabled",
+                            "Value": "true"
+                        },
+                        {
+                            "Key": "kubernetes.io/cluster/my-eks-cluster",
+                            "Value": "owned"
+                        },
+                        {
+                            "Key": "k8s.io/cluster-autoscaler/my-eks-cluster",
+                            "Value": "owned"
+                        },
+                        {
+                            "Key": "aws:autoscaling:groupName",
+                            "Value": "eks-my-eks-cluster-node-group-52cd4665-6b2b-cf11-6677-eed20e95044d"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 1,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "optional",
+                        "HttpPutResponseHopLimit": 2,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2025-11-16T13:12:15+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "legacy-bios",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false
+                    },
+                    "InstanceId": "i-0f046c89e8770e772",
+                    "ImageId": "ami-047a86876f9757e82",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "PrivateDnsName": "ip-10-0-3-58.eu-west-1.compute.internal",
+                    "PublicDnsName": "",
+                    "StateTransitionReason": "",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "t3.micro",
+                    "LaunchTime": "2025-11-16T13:12:15+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "euw1-az3",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "eu-west-1b"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-058eaefcd2fc74f48",
+                    "VpcId": "vpc-006ae52e29feb4c03",
+                    "PrivateIpAddress": "10.0.3.58"
+                }
+            ]
+        }
+    ]
+}

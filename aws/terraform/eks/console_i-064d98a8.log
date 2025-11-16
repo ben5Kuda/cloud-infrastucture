@@ -1,0 +1,698 @@
+i-064d98a8722fdf9a1	[H[J[1;1H[H[J[1;1H[    0.000000] Linux version 5.10.245-241.978.amzn2.x86_64 (mockbuild@ip-10-0-55-40) (gcc10-gcc (GCC) 10.5.0 20230707 (Red Hat 10.5.0-1), GNU ld version 2.35.2-9.amzn2.0.5) #1 SMP Fri Oct 31 17:59:42 UTC 2025
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-5.10.245-241.978.amzn2.x86_64 root=UUID=c9f791dc-c4d4-4706-8ca2-861d3e3dd258 ro console=tty0 console=ttyS0,115200n8 net.ifnames=0 biosdevname=0 nvme_core.io_timeout=4294967295 rd.emergency=poweroff rd.shell=0 LANG=en_US.UTF-8 KEYTABLE=us psi=1 clocksource=tsc tsc=reliable
+[    0.000000] KASLR enabled
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000003e3e9fff] usable
+[    0.000000] BIOS-e820: [mem 0x000000003e3ea000-0x000000003fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000e0000000-0x00000000e03fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] SMBIOS 2.7 present.
+[    0.000000] DMI: Amazon EC2 t3.micro/, BIOS 1.0 10/16/2017
+[    0.000000] Hypervisor detected: KVM
+[    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00
+[    0.000000] kvm-clock: cpu 0, msr 15601001, primary cpu clock
+[    0.000000] kvm-clock: using sched offset of 2188628322 cycles
+[    0.000002] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.000005] tsc: Detected 2500.006 MHz processor
+[    0.000608] last_pfn = 0x3e3ea max_arch_pfn = 0x400000000
+[    0.000659] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[    0.007897] check: Scanning 1 areas for low memory corruption
+[    0.007968] Using GB pages for direct mapping
+[    0.008110] RAMDISK: [mem 0x360cf000-0x3705efff]
+[    0.008121] ACPI: Early table checksum verification disabled
+[    0.008128] ACPI: RSDP 0x00000000000F8F40 000014 (v00 AMAZON)
+[    0.008135] ACPI: RSDT 0x000000003E3EE350 000044 (v01 AMAZON AMZNRSDT 00000001 AMZN 00000001)
+[    0.008140] ACPI: FACP 0x000000003E3EFF80 000074 (v01 AMAZON AMZNFACP 00000001 AMZN 00000001)
+[    0.008145] ACPI: DSDT 0x000000003E3EE3A0 0010E9 (v01 AMAZON AMZNDSDT 00000001 AMZN 00000001)
+[    0.008148] ACPI: FACS 0x000000003E3EFF40 000040
+[    0.008151] ACPI: SSDT 0x000000003E3EF6C0 00087A (v01 AMAZON AMZNSSDT 00000001 AMZN 00000001)
+[    0.008154] ACPI: APIC 0x000000003E3EF5D0 000076 (v01 AMAZON AMZNAPIC 00000001 AMZN 00000001)
+[    0.008157] ACPI: SRAT 0x000000003E3EF530 0000A0 (v01 AMAZON AMZNSRAT 00000001 AMZN 00000001)
+[    0.008160] ACPI: SLIT 0x000000003E3EF4C0 00006C (v01 AMAZON AMZNSLIT 00000001 AMZN 00000001)
+[    0.008164] ACPI: WAET 0x000000003E3EF490 000028 (v01 AMAZON AMZNWAET 00000001 AMZN 00000001)
+[    0.008168] ACPI: HPET 0x00000000000C9000 000038 (v01 AMAZON AMZNHPET 00000001 AMZN 00000001)
+[    0.008171] ACPI: SSDT 0x00000000000C9040 00007B (v01 AMAZON AMZNSSDT 00000001 AMZN 00000001)
+[    0.008174] ACPI: Reserving FACP table memory at [mem 0x3e3eff80-0x3e3efff3]
+[    0.008175] ACPI: Reserving DSDT table memory at [mem 0x3e3ee3a0-0x3e3ef488]
+[    0.008176] ACPI: Reserving FACS table memory at [mem 0x3e3eff40-0x3e3eff7f]
+[    0.008177] ACPI: Reserving SSDT table memory at [mem 0x3e3ef6c0-0x3e3eff39]
+[    0.008178] ACPI: Reserving APIC table memory at [mem 0x3e3ef5d0-0x3e3ef645]
+[    0.008179] ACPI: Reserving SRAT table memory at [mem 0x3e3ef530-0x3e3ef5cf]
+[    0.008180] ACPI: Reserving SLIT table memory at [mem 0x3e3ef4c0-0x3e3ef52b]
+[    0.008181] ACPI: Reserving WAET table memory at [mem 0x3e3ef490-0x3e3ef4b7]
+[    0.008183] ACPI: Reserving HPET table memory at [mem 0xc9000-0xc9037]
+[    0.008184] ACPI: Reserving SSDT table memory at [mem 0xc9040-0xc90ba]
+[    0.008229] SRAT: PXM 0 -> APIC 0x00 -> Node 0
+[    0.008230] SRAT: PXM 0 -> APIC 0x01 -> Node 0
+[    0.008234] ACPI: SRAT: Node 0 PXM 0 [mem 0x00000000-0x3fffffff]
+[    0.008256] NODE_DATA(0) allocated [mem 0x3e3c7000-0x3e3e8fff]
+[    0.008754] Zone ranges:
+[    0.008755]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.008757]   DMA32    [mem 0x0000000001000000-0x000000003e3e9fff]
+[    0.008759]   Normal   empty
+[    0.008760] Movable zone start for each node
+[    0.008763] Early memory node ranges
+[    0.008764]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.008765]   node   0: [mem 0x0000000000100000-0x000000003e3e9fff]
+[    0.008767] Initmem setup node 0 [mem 0x0000000000001000-0x000000003e3e9fff]
+[    0.008779] On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.008820] On node 0, zone DMA: 97 pages in unavailable ranges
+[    0.009550] On node 0, zone DMA32: 7190 pages in unavailable ranges
+[    0.009979] ACPI: PM-Timer IO Port: 0xb008
+[    0.009989] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.010048] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23
+[    0.010050] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.010052] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.010054] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.010055] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.010061] Using ACPI (MADT) for SMP configuration information
+[    0.010062] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.010065] TSC deadline timer available
+[    0.010067] smpboot: Allowing 2 CPUs, 0 hotplug CPUs
+[    0.010092] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[    0.010095] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+[    0.010098] [mem 0x40000000-0xdfffffff] available for PCI devices
+[    0.010099] Booting paravirtualized kernel on KVM
+[    0.010103] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.014138] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:2 nr_cpu_ids:2 nr_node_ids:1
+[    0.014478] percpu: Embedded 62 pages/cpu s217088 r8192 d28672 u1048576
+[    0.015199] kvm-guest: stealtime: cpu 0, msr 3d034080
+[    0.015203] kvm-guest: PV spinlocks enabled
+[    0.015207] PV qspinlock hash table entries: 256 (order: 0, 4096 bytes, linear)
+[    0.015215] Built 1 zonelists, mobility grouping on.  Total pages: 250851
+[    0.015217] Policy zone: DMA32
+[    0.015219] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.10.245-241.978.amzn2.x86_64 root=UUID=c9f791dc-c4d4-4706-8ca2-861d3e3dd258 ro console=tty0 console=ttyS0,115200n8 net.ifnames=0 biosdevname=0 nvme_core.io_timeout=4294967295 rd.emergency=poweroff rd.shell=0 LANG=en_US.UTF-8 KEYTABLE=us psi=1 clocksource=tsc tsc=reliable
+[    0.015358] Fallback order for Node 0: 0 
+[    0.015509] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.015585] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.015619] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.017502] Memory: 261408K/1019424K available (12301K kernel code, 9446K rwdata, 8076K rodata, 2476K init, 18724K bss, 92024K reserved, 0K cma-reserved)
+[    0.017725] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.017736] Kernel/User page tables isolation: enabled
+[    0.017763] ftrace: allocating 40238 entries in 158 pages
+[    0.038467] ftrace: allocated 158 pages with 5 groups
+[    0.038581] rcu: Hierarchical RCU implementation.
+[    0.038582] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=2.
+[    0.038584] 	Rude variant of Tasks RCU enabled.
+[    0.038585] 	Tracing variant of Tasks RCU enabled.
+[    0.038586] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.038587] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.042360] NR_IRQS: 524544, nr_irqs: 440, preallocated irqs: 16
+[    0.042560] random: crng init done
+[    0.153893] Console: colour VGA+ 80x25
+[    0.575894] printk: console [tty0] enabled
+[    0.683379] printk: console [ttyS0] enabled
+[    0.686976] ACPI: Core revision 20200925
+[    0.690600] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 30580167144 ns
+[    0.697905] APIC: Switch to symmetric I/O mode setup
+[    0.702189] x2apic enabled
+[    0.705532] Switched APIC routing to physical x2apic.
+[    0.711134] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x24093fa6a7c, max_idle_ns: 440795295209 ns
+[    0.719033] Calibrating delay loop (skipped) preset value.. 5000.01 BogoMIPS (lpj=10000024)
+[    0.723030] Last level iTLB entries: 4KB 64, 2MB 8, 4MB 8
+[    0.723030] Last level dTLB entries: 4KB 64, 2MB 32, 4MB 32, 1GB 4
+[    0.723030] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    0.723030] Spectre V2 : Mitigation: Retpolines
+[    0.723030] Spectre V2 : Spectre v2 / SpectreRSB mitigation: Filling RSB on context switch
+[    0.723030] Spectre V2 : Spectre v2 / SpectreRSB : Filling RSB on VMEXIT
+[    0.723030] RETBleed: WARNING: Spectre v2 mitigation leaves CPU vulnerable to RETBleed attacks, data leaks possible!
+[    0.723030] RETBleed: Vulnerable
+[    0.723030] Speculative Store Bypass: Vulnerable
+[    0.723030] MDS: Vulnerable: Clear CPU buffers attempted, no microcode
+[    0.723030] MMIO Stale Data: Vulnerable: Clear CPU buffers attempted, no microcode
+[    0.723030] GDS: Unknown: Dependent on hypervisor status
+[    0.723030] active return thunk: its_return_thunk
+[    0.723030] ITS: Mitigation: Aligned branch/return thunks
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x020: 'AVX-512 opmask'
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x040: 'AVX-512 Hi256'
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x080: 'AVX-512 ZMM_Hi256'
+[    0.723030] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+[    0.723030] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.723030] x86/fpu: xstate_offset[3]:  832, xstate_sizes[3]:   64
+[    0.723030] x86/fpu: xstate_offset[4]:  896, xstate_sizes[4]:   64
+[    0.723030] x86/fpu: xstate_offset[5]:  960, xstate_sizes[5]:   64
+[    0.723030] x86/fpu: xstate_offset[6]: 1024, xstate_sizes[6]:  512
+[    0.723030] x86/fpu: xstate_offset[7]: 1536, xstate_sizes[7]: 1024
+[    0.723030] x86/fpu: xstate_offset[9]: 2560, xstate_sizes[9]:    8
+[    0.723030] x86/fpu: Enabled xstate features 0x2ff, context size is 2568 bytes, using 'compacted' format.
+[    0.723030] Freeing SMP alternatives memory: 32K
+[    0.723030] pid_max: default: 32768 minimum: 301
+[    0.723030] LSM: Security Framework initializing
+[    0.723030] Yama: becoming mindful.
+[    0.723030] SELinux:  Initializing.
+[    0.723030] LSM support for eBPF active
+[    0.723030] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.723030] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.723030] smpboot: CPU0: Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz (family: 0x6, model: 0x55, stepping: 0x7)
+[    0.723163] Performance Events: unsupported p6 CPU model 85 no PMU driver, software events only.
+[    0.727081] rcu: Hierarchical SRCU implementation.
+[    0.731694] NMI watchdog: Perf NMI watchdog permanently disabled
+[    0.735105] smp: Bringing up secondary CPUs ...
+[    0.738866] x86: Booting SMP configuration:
+[    0.739035] .... node  #0, CPUs:      #1
+[    0.680478] kvm-clock: cpu 1, msr 15601041, secondary cpu clock
+[    0.740956] kvm-guest: stealtime: cpu 1, msr 3d134080
+[    0.747121] MDS CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html for more details.
+[    0.751045] MMIO Stale Data CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/processor_mmio_stale_data.html for more details.
+[    0.755086] smp: Brought up 1 node, 2 CPUs
+[    0.758699] smpboot: Max logical packages: 1
+[    0.759035] smpboot: Total of 2 processors activated (10000.02 BogoMIPS)
+[    0.764374] node 0 deferred pages initialised in 0ms
+[    0.767160] devtmpfs: initialized
+[    0.770385] x86/mm: Memory block size: 128MB
+[    0.771256] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.779057] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.783271] NET: Registered protocol family 16
+[    0.786996] DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+[    0.791037] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.799036] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.803043] audit: initializing netlink subsys (disabled)
+[    0.807066] audit: type=2000 audit(1763298740.849:1): state=initialized audit_enabled=0 res=1
+[    0.807150] thermal_sys: Registered thermal governor 'fair_share'
+[    0.811047] thermal_sys: Registered thermal governor 'step_wise'
+[    0.815044] thermal_sys: Registered thermal governor 'user_space'
+[    0.819071] cpuidle: using governor ladder
+[    0.826546] cpuidle: using governor menu
+[    0.827209] ACPI: bus type PCI registered
+[    0.830762] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.831165] PCI: Using configuration type 1 for base access
+[    0.836704] Kprobes globally optimized
+[    0.839042] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.843053] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.981631] ACPI: Added _OSI(Module Device)
+[    0.983044] ACPI: Added _OSI(Processor Device)
+[    0.986662] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.987037] ACPI: Added _OSI(Linux-Dell-Video)
+[    0.990646] ACPI: Added _OSI(Linux-Lenovo-NV-HDMI-Audio)
+[    0.991034] ACPI: Added _OSI(Linux-HPI-Hybrid-Graphics)
+[    0.995737] ACPI: 3 ACPI AML tables successfully acquired and loaded
+[    0.999996] ACPI: Interpreter enabled
+[    1.003049] ACPI: (supports S0 S4 S5)
+[    1.006374] ACPI: Using IOAPIC for interrupt routing
+[    1.007062] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    1.011293] ACPI: Enabled 16 GPEs in block 00 to 0F
+[    1.018233] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    1.019040] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI HPX-Type3]
+[    1.023045] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended PCI configuration space under this bridge.
+[    1.027380] acpiphp: Slot [3] registered
+[    1.030851] acpiphp: Slot [4] registered
+[    1.031066] acpiphp: Slot [5] registered
+[    1.034618] acpiphp: Slot [6] registered
+[    1.035061] acpiphp: Slot [7] registered
+[    1.038577] acpiphp: Slot [8] registered
+[    1.039059] acpiphp: Slot [9] registered
+[    1.042530] acpiphp: Slot [10] registered
+[    1.043058] acpiphp: Slot [11] registered
+[    1.046582] acpiphp: Slot [12] registered
+[    1.047057] acpiphp: Slot [13] registered
+[    1.050562] acpiphp: Slot [14] registered
+[    1.051059] acpiphp: Slot [15] registered
+[    1.054559] acpiphp: Slot [16] registered
+[    1.055060] acpiphp: Slot [17] registered
+[    1.058555] acpiphp: Slot [18] registered
+[    1.059057] acpiphp: Slot [19] registered
+[    1.062549] acpiphp: Slot [20] registered
+[    1.063055] acpiphp: Slot [21] registered
+[    1.066643] acpiphp: Slot [22] registered
+[    1.067055] acpiphp: Slot [23] registered
+[    1.070640] acpiphp: Slot [24] registered
+[    1.071061] acpiphp: Slot [25] registered
+[    1.074648] acpiphp: Slot [26] registered
+[    1.075061] acpiphp: Slot [27] registered
+[    1.078644] acpiphp: Slot [28] registered
+[    1.079056] acpiphp: Slot [29] registered
+[    1.082603] acpiphp: Slot [30] registered
+[    1.083056] acpiphp: Slot [31] registered
+[    1.086624] PCI host bridge to bus 0000:00
+[    1.087037] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[    1.091036] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[    1.095035] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[    1.099035] pci_bus 0000:00: root bus resource [mem 0x80000000-0xfebfffff window]
+[    1.103034] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    1.107080] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000
+[    1.111490] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100
+[    1.116114] pci 0000:00:01.3: [8086:7113] type 00 class 0x000000
+[    1.119813] pci 0000:00:01.3: quirk: [io  0xb000-0xb03f] claimed by PIIX4 ACPI
+[    1.123051] pci 0000:00:01.3: quirk: [io  0xb100-0xb10f] claimed by PIIX4 SMB
+[    1.127091] pci 0000:00:01.3: PIIX4 devres E PIO at fff0-ffff
+[    1.131048] pci 0000:00:01.3: PIIX4 devres F MMIO at ffc00000-ffffffff
+[    1.135046] pci 0000:00:01.3: PIIX4 devres G PIO at fff0-ffff
+[    1.139048] pci 0000:00:01.3: PIIX4 devres H MMIO at ffc00000-ffffffff
+[    1.143047] pci 0000:00:01.3: PIIX4 devres I PIO at fff0-ffff
+[    1.147047] pci 0000:00:01.3: PIIX4 devres J PIO at fff0-ffff
+[    1.151039] pci 0000:00:01.3: quirk_piix4_acpi+0x0/0x170 took 31250 usecs
+[    1.155385] pci 0000:00:03.0: [1d0f:1111] type 00 class 0x030000
+[    1.159630] pci 0000:00:03.0: reg 0x10: [mem 0xfe400000-0xfe7fffff pref]
+[    1.165015] pci 0000:00:03.0: reg 0x30: [mem 0xfebe0000-0xfebeffff pref]
+[    1.167452] pci 0000:00:04.0: [1d0f:8061] type 00 class 0x010802
+[    1.172728] pci 0000:00:04.0: reg 0x10: [mem 0xfebf0000-0xfebf3fff]
+[    1.180194] pci 0000:00:05.0: [1d0f:ec20] type 00 class 0x020000
+[    1.183972] pci 0000:00:05.0: reg 0x10: [mem 0xfebf4000-0xfebf7fff]
+[    1.192560] ACPI: PCI Interrupt Link [LNKA] (IRQs 5 *10 11)
+[    1.195130] ACPI: PCI Interrupt Link [LNKB] (IRQs 5 *10 11)
+[    1.199123] ACPI: PCI Interrupt Link [LNKC] (IRQs 5 10 *11)
+[    1.203124] ACPI: PCI Interrupt Link [LNKD] (IRQs 5 10 *11)
+[    1.207078] ACPI: PCI Interrupt Link [LNKS] (IRQs *9)
+[    1.211486] iommu: Default domain type: Translated 
+[    1.215066] pci 0000:00:03.0: vgaarb: setting as boot VGA device
+[    1.219030] pci 0000:00:03.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[    1.219046] pci 0000:00:03.0: vgaarb: bridge control possible
+[    1.223034] vgaarb: loaded
+[    1.226156] EDAC MC: Ver: 3.0.0
+[    1.227277] NetLabel: Initializing
+[    1.230495] NetLabel:  domain hash size = 128
+[    1.231044] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    1.235050] NetLabel:  unlabeled traffic allowed by default
+[    1.239035] PCI: Using ACPI for IRQ routing
+[    1.242693] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0, 0, 0, 0, 0, 0
+[    1.247076] hpet0: 8 comparators, 32-bit 62.500000 MHz counter
+[    1.255038] clocksource: Switched to clocksource kvm-clock
+[    1.278101] VFS: Disk quotas dquot_6.6.0
+[    1.281583] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.286248] pnp: PnP ACPI init
+[    1.289834] pnp: PnP ACPI: found 5 devices
+[    1.299827] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    1.307140] NET: Registered protocol family 2
+[    1.310848] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.318287] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    1.325461] TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    1.332297] TCP bind hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    1.338896] TCP: Hash tables configured (established 8192 bind 8192)
+[    1.343423] MPTCP token hash table entries: 1024 (order: 2, 24576 bytes, linear)
+[    1.350108] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    1.354674] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    1.359447] NET: Registered protocol family 1
+[    1.363089] NET: Registered protocol family 44
+[    1.366774] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[    1.371102] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[    1.375423] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[    1.380021] pci_bus 0000:00: resource 7 [mem 0x80000000-0xfebfffff window]
+[    1.384683] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[    1.388930] pci 0000:00:01.0: Activating ISA DMA hang workarounds
+[    1.393273] pci 0000:00:03.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[    1.400227] PCI: CLS 0 bytes, default 64
+[    1.403932] Trying to unpack rootfs image as initramfs...
+[    1.432029] Freeing initrd memory: 15936K
+[    1.435642] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x24093fa6a7c, max_idle_ns: 440795295209 ns
+[    1.543597] clocksource: Switched to clocksource tsc
+[    1.547738] check: Scanning for low memory corruption every 60 seconds
+[    1.555424] Initialise system trusted keyrings
+[    1.559116] Key type blacklist registered
+[    1.562656] workingset: timestamp_bits=36 max_order=18 bucket_order=0
+[    1.568236] zbud: loaded
+[    1.571327] SGI XFS with ACLs, security attributes, quota, no debug enabled
+[    1.576721] Key type asymmetric registered
+[    1.580252] Asymmetric key parser 'x509' registered
+[    1.584079] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    1.590764] io scheduler mq-deadline registered
+[    1.594437] io scheduler kyber registered
+[    1.597940] io scheduler bfq registered
+[    1.601773] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    1.606567] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    1.611177] 00:04: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    1.618875] nvme nvme0: pci function 0000:00:04.0
+[    1.622822] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[    1.623140] PCI Interrupt Link [LNKD] enabled at IRQ 11
+[    1.630160] i8042: Warning: Keylock active
+[    1.638860] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    1.643041] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    1.643656] nvme nvme0: 2/0/0 default/read/poll queues
+[    1.647238] rtc_cmos 00:00: RTC can wake from S4
+[    1.651406] nvme0n1: detected capacity change from 0 to 53687091200
+[    1.656383] rtc_cmos 00:00: registered as rtc0
+[    1.663767] rtc_cmos 00:00: setting system clock to 2025-11-16T13:12:22 UTC (1763298742)
+[    1.670824] rtc_cmos 00:00: alarms up to one day, 114 bytes nvram
+[    1.671976] GPT:Primary header thinks Alt. header is not at the end of the disk.
+[    1.675225] intel_pstate: CPU model not supported
+[    1.682076] GPT:8388607 != 104857599
+[    1.682077] GPT:Alternate GPT header not at the end of the disk.
+[    1.685947] hid: raw HID events driver (C) Jiri Kosina
+[    1.689350] GPT:8388607 != 104857599
+[    1.693923] NET: Registered protocol family 10
+[    1.697713] GPT: Use GNU Parted to correct GPT errors.
+[    1.705501] Segment Routing with IPv6
+[    1.709462]  nvme0n1: p1 p128
+[    1.712945] NET: Registered protocol family 17
+[    1.720307] IPI shorthand broadcast: enabled
+[    1.724010] sched_clock: Marking stable (1047496907, 676478193)->(2199853438, -475878338)
+[    1.731103] registered taskstats version 1
+[    1.734696] Loading compiled-in X.509 certificates
+[    1.740567] Loaded X.509 cert 'Build time autogenerated kernel key: ef31d86cdd5208790af6f22cc91b21d1efd5e2fd'
+[    1.748329] zswap: loaded using pool lzo/zbud
+[    1.752195] Key type .fscrypt registered
+[    1.755722] Key type fscrypt-provisioning registered
+[    1.759664] ima: No TPM chip found, activating TPM-bypass!
+[    1.763855] ima: Allocated hash algorithm: sha1
+[    1.767653] ima: No architecture policies found
+[    1.771815] clk: Disabling unused clocks
+[    1.776761] Freeing unused decrypted memory: 2036K
+[    1.781113] Freeing unused kernel image (initmem) memory: 2476K
+[    1.792604] Write protecting the kernel read-only data: 22528k
+[    1.797495] Freeing unused kernel image (text/rodata gap) memory: 2032K
+[    1.802069] Freeing unused kernel image (rodata/data gap) memory: 116K
+[    1.806569] Run /init as init process
+[    1.813047] systemd[1]: systemd 219 running in system mode. (+PAM +AUDIT +SELINUX +IMA -APPARMOR +SMACK +SYSVINIT +UTMP +LIBCRYPTSETUP +GCRYPT +GNUTLS +ACL +XZ +LZ4 -SECCOMP +BLKID +ELFUTILS +KMOD +IDN)
+[    1.825872] systemd[1]: Detected virtualization amazon.
+[    1.829873] systemd[1]: Detected architecture x86-64.
+[    1.833793] systemd[1]: Running in initial RAM disk.
+
+Welcome to [0;34mAmazon Linux 2 dracut-033-535.amzn2.1.6 (Initramfs)[0m!
+
+[    1.838856] systemd[1]: No hostname configured.
+[    1.842614] systemd[1]: Set hostname to <localhost>.
+[    1.846530] systemd[1]: Initializing machine ID from VM UUID.
+[    1.875694] systemd[1]: Reached target Local File Systems.
+[[32m  OK  [0m] Reached target Local File Systems.
+[    1.880884] systemd[1]: Started Dispatch Password Requests to Console Directory Watch.
+[[32m  OK  [0m] Started Dispatch Password Requests to Console Directory Watch.
+[    1.889049] systemd[1]: Reached target Paths.
+[[32m  OK  [0m] Reached target Paths.
+[[32m  OK  [0m] Reached target Swap.
+[[32m  OK  [0m] Reached target Timers.
+[[32m  OK  [0m] Created slice Root Slice.
+[[32m  OK  [0m] Listening on udev Kernel Socket.
+[[32m  OK  [0m] Created slice System Slice.
+[[32m  OK  [0m] Listening on Journal Socket.
+         Starting Journal Service...
+         Starting Create list of required st... nodes for the current kernel...
+         Starting Apply Kernel Variables...
+[[32m  OK  [0m] Reached target Slices.
+[[32m  OK  [0m] Listening on udev Control Socket.
+[[32m  OK  [0m] Reached target Sockets.
+[[32m  OK  [0m] Started Journal Service.
+[[32m  OK  [0m] Started Create list of required sta...ce nodes for the current kernel.
+[[32m  OK  [0m] Started Apply Kernel Variables.
+         Starting Create Static Device Nodes in /dev...
+[[32m  OK  [0m] Started Create Static Device Nodes in /dev.
+         Starting udev Kernel Device Manager...
+[[32m  OK  [0m] Started udev Kernel Device Manager.
+         Starting udev Coldplug all Devices...
+[[32m  OK  [0m] Started udev Coldplug all Devices.
+[[32m  OK  [0m] Reached target System Initialization.
+[[32m  OK  [0m] Reached target Basic System.
+         Starting dracut initqueue hook...
+[    2.157055] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input0
+[[32m  OK  [0m] Found device Amazon Elastic Block Store /.
+         Starting File System Check on /dev/...c-c4d4-4706-8ca2-861d3e3dd258...
+[[32m  OK  [0m] Started File System Check on /dev/d...1dc-c4d4-4706-8ca2-861d3e3dd258.
+[[32m  OK  [0m] Started dracut initqueue hook.
+         Mounting /sysroot...
+[[32m  OK  [0m] Reached target Remote File Systems (Pre).
+[[32m  OK  [0m] Reached target Remote File Systems.
+[    2.255185] XFS (nvme0n1p1): Mounting V5 Filesystem
+[    2.383858] XFS (nvme0n1p1): Ending clean mount
+[[32m  OK  [0m] Mounted /sysroot.
+[[32m  OK  [0m] Reached target Initrd Root File System.
+         Starting Reload Configuration from the Real Root...
+[[32m  OK  [0m] Started Reload Configuration from the Real Root.
+[[32m  OK  [0m] Reached target Initrd File Systems.
+[[32m  OK  [0m] Reached target Initrd Default Target.
+         Starting dracut pre-pivot and cleanup hook...
+[[32m  OK  [0m] Started dracut pre-pivot and cleanup hook.
+         Starting Cleaning Up and Shutting Down Daemons...
+[[32m  OK  [0m] Stopped dracut pre-pivot and cleanup hook.
+[[32m  OK  [0m] Stopped target Remote File Systems.
+[[32m  OK  [0m] Stopped target Remote File Systems (Pre).
+[[32m  OK  [0m] Stopped target Initrd Default Target.
+[[32m  OK  [0m] Stopped target Basic System.
+[[32m  OK  [0m] Stopped target System Initialization.
+[[32m  OK  [0m] Stopped Apply Kernel Variables.
+         Stopping udev Kernel Device Manager...
+[[32m  OK  [0m] Stopped target Swap.
+[[32m  OK  [0m] Stopped target Sockets.
+[[32m  OK  [0m] Stopped target Paths.
+[[32m  OK  [0m] Stopped Dispatch Password Requests to Console Directory Watch.
+[[32m  OK  [0m] Stopped target Slices.
+[[32m  OK  [0m] Stopped target Local File Systems.
+[[32m  OK  [0m] Stopped dracut initqueue hook.
+[[32m  OK  [0m] Stopped udev Coldplug all Devices.
+[[32m  OK  [0m] Stopped target Timers.
+[[32m  OK  [0m] Started Cleaning Up and Shutting Down Daemons.
+[[32m  OK  [0m] Stopped udev Kernel Device Manager.
+[[32m  OK  [0m] Stopped Create Static Device Nodes in /dev.
+[[32m  OK  [0m] Stopped Create list of required sta...ce nodes for the current kernel.
+[[32m  OK  [0m] Closed udev Control Socket.
+[[32m  OK  [0m] Closed udev Kernel Socket.
+         Starting Cleanup udevd DB...
+[[32m  OK  [0m] Started Cleanup udevd DB.
+[[32m  OK  [0m] Reached target Switch Root.
+         Starting Switch Root...
+[    2.578067] systemd-journald[763]: Received SIGTERM from PID 1 (systemd).
+[    2.606208] printk: systemd: 13 output lines suppressed due to ratelimiting
+[    2.770414] SELinux:  Runtime disable is deprecated, use selinux=0 on the kernel cmdline.
+[    2.777513] SELinux:  Disabled at runtime.
+[    2.852551] audit: type=1404 audit(1763298743.687:2): enforcing=0 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=0 old-enabled=1 lsm=selinux res=1
+
+Welcome to [0;33mAmazon Linux 2[0m!
+
+[[32m  OK  [0m] Stopped Switch Root.
+[[32m  OK  [0m] Stopped Journal Service.
+         Starting Journal Service...
+         Mounting Debug File System...
+[[32m  OK  [0m] Listening on Delayed Shutdown Socket.
+[[32m  OK  [0m] Listening on /dev/initctl Compatibility Named Pipe.
+         Starting Read and set NIS domainname from /etc/sysconfig/network...
+[[32m  OK  [0m] Reached target Swap.
+[[32m  OK  [0m] Reached target Local Encrypted Volumes.
+[[32m  OK  [0m] Listening on udev Control Socket.
+[[32m  OK  [0m] Created slice system-getty.slice.
+         Mounting POSIX Message Queue File System...
+[[32m  OK  [0m] Set up automount Arbitrary Executab...ats File System Automount Point.
+[[32m  OK  [0m] Started Dispatch Password Requests to Console Directory Watch.
+[[32m  OK  [0m] Created slice User and Session Slice.
+[[32m  OK  [0m] Stopped target Switch Root.
+[[32m  OK  [0m] Stopped target Initrd File Systems.
+[[32m  OK  [0m] Created slice Kubernetes and container runtime slice.
+[[32m  OK  [0m] Reached target Slices.
+         Starting Create list of required st... nodes for the current kernel...
+[[32m  OK  [0m] Listening on LVM2 poll daemon socket.
+         Mounting Huge Pages File System...
+[[32m  OK  [0m] Started Forward Password Requests to Wall Directory Watch.
+[[32m  OK  [0m] Listening on udev Kernel Socket.
+[[32m  OK  [0m] Created slice system-serial\x2dgetty.slice.
+[[32m  OK  [0m] Listening on LVM2 metadata daemon socket.
+[[32m  OK  [0m] Listening on Device-mapper event daemon FIFOs.
+         Starting Monitoring of LVM2 mirrors... dmeventd or progress polling...
+[[32m  OK  [0m] Stopped target Initrd Root File System.
+[[32m  OK  [0m] Created slice system-selinux\x2dpol...grate\x2dlocal\x2dchanges.slice.
+         Starting Setup Virtual Console...
+         Starting Remount Root and Kernel File Systems...
+[[32m  OK  [0m] Started Journal Service.
+[[32m  OK  [0m] Started Create list of required sta...ce nodes for the current kernel.
+         Starting Create Static Device Nodes in /dev...
+[[32m  OK  [0m] Mounted Debug File System.
+[[32m  OK  [0m] Mounted POSIX Message Queue File System.
+[[32m  OK  [0m] Mounted Huge Pages File System.
+[[32m  OK  [0m] Started Setup Virtual Console.
+[    3.334555] xfs filesystem being remounted at / supports timestamps until 2038-01-19 (0x7fffffff)
+[[32m  OK  [0m] Started Remount Root and Kernel File Systems.
+[[32m  OK  [0m] Started Read and set NIS domainname from /etc/sysconfig/network.
+         Starting Relabel kernel modules early in the boot, if needed...
+         Starting Flush Journal to Persistent Storage...
+         Starting udev Coldplug all Devices...
+         Starting Configure read-only root support...
+[[32m  OK  [0m] Started Create Static Device Nodes in /dev.
+[[32m  OK  [0m] Started LVM2 metadata daemon.
+         Starting udev Kernel Device Manager...
+[[32m  OK  [0m] Started Relabel kernel modules early in the boot, if needed.
+         Starting Load Kernel Modules...
+[[32m  OK  [0m] Started udev Coldplug all Devices.
+[    3.395528] systemd-journald[1225]: Received request to flush runtime journal from PID 1
+[[32m  OK  [0m] Started Configure read-only root support.
+         Starting Load/Save Random Seed...
+[[32m  OK  [0m] Started Load/Save Random Seed.
+[[32m  OK  [0m] Started Flush Journal to Persistent Storage.
+[[32m  OK  [0m] Started udev Kernel Device Manager.
+[    3.482125] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[    3.496561] Bridge firewalling registered
+[    3.520562] pps_core: LinuxPPS API ver. 1 registered
+[    3.524660] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    3.536323] PTP clock support registered
+[    3.547484] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input3
+[    3.561157] ena 0000:00:05.0: Elastic Network Adapter (ENA) v2.15.0g
+[[32m  OK  [0m] Found device /dev/ttyS0.
+[    3.570833] input: ImPS/2 Generic Wheel Mouse as /devices/platform/i8042/serio1/input/input4
+[    3.576512] ena 0000:00:05.0: ENA device version: 0.10
+[    3.579121] ACPI: Power Button [PWRF]
+[    3.582862] ena 0000:00:05.0: ENA controller version: 0.0.1 implementation version 1
+[    3.586380] input: Sleep Button as /devices/LNXSYSTM:00/LNXSLPBN:00/input/input5
+[    3.601140] ACPI: Sleep Button [SLPF]
+[    3.622273] mousedev: PS/2 mouse device common for all mice
+[    3.647376] cryptd: max_cpu_qlen set to 1000
+[    3.660508] ena 0000:00:05.0: LLQ is not supported Fallback to host mode policy.
+[    3.679704] ena 0000:00:05.0: Elastic Network Adapter (ENA) found at mem febf4000, mac addr 06:1a:85:9e:40:57
+[    3.689476] AVX2 version of gcm_enc/dec engaged.
+[    3.693374] AES CTR mode by8 optimization enabled
+[[32m  OK  [0m] Started Load Kernel Modules.
+         Starting Apply Kernel Variables...
+[[32m  OK  [0m] Started Apply Kernel Variables.
+[[32m  OK  [0m] Started Monitoring of LVM2 mirrors,...ng dmeventd or progress polling.
+[[32m  OK  [0m] Reached target Local File Systems (Pre).
+[[32m  OK  [0m] Reached target Local File Systems.
+         Starting Commit a transient machine-id on disk...
+         Starting Preprocess NFS configuration...
+         Starting Create Volatile Files and Directories...
+[[32m  OK  [0m] Started Commit a transient machine-id on disk.
+[[32m  OK  [0m] Started Preprocess NFS configuration.
+[[32m  OK  [0m] Started Create Volatile Files and Directories.
+         Starting Security Auditing Service...
+         Mounting RPC Pipe File System...
+[    4.110924] RPC: Registered named UNIX socket transport module.
+[    4.115268] RPC: Registered udp transport module.
+[    4.119038] RPC: Registered tcp transport module.
+[    4.122831] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[[32m  OK  [0m] Mounted RPC Pipe File System.
+[[32m  OK  [0m] Reached target rpc_pipefs.target.
+[[32m  OK  [0m] Started Security Auditing Service.
+         Starting Update UTMP about System Boot/Shutdown...
+[[32m  OK  [0m] Started Update UTMP about System Boot/Shutdown.
+[[32m  OK  [0m] Reached target System Initialization.
+[[32m  OK  [0m] Started Flexible branding.
+[[32m  OK  [0m] Reached target Paths.
+[[32m  OK  [0m] Started Daily Cleanup of Temporary Directories.
+[[32m  OK  [0m] Reached target Timers.
+[[32m  OK  [0m] Listening on RPCbind Server Activation Socket.
+         Starting RPC bind service...
+[[32m  OK  [0m] Listening on D-Bus System Message Bus Socket.
+[[32m  OK  [0m] Reached target Sockets.
+[[32m  OK  [0m] Reached target Basic System.
+         Starting Login Service...
+[[32m  OK  [0m] Started irqbalance daemon.
+         Starting Hardware RNG Entropy Gatherer Wake threshold service...
+         Starting NTP client/server...
+         Starting Initial cloud-init job (pre-networking)...
+[[32m  OK  [0m] Started D-Bus System Message Bus.
+         Starting Dump dmesg to /var/log/dmesg...
+         Starting GSSAPI Proxy Daemon...
+[[32m  OK  [0m] Started RPC bind service.
+[[32m  OK  [0m] Started Hardware RNG Entropy Gatherer Wake threshold service.
+[[32m  OK  [0m] Started Hardware RNG Entropy Gatherer Daemon.
+[[32m  OK  [0m] Started Login Service.
+[[32m  OK  [0m] Started NTP client/server.
+[[32m  OK  [0m] Started Dump dmesg to /var/log/dmesg.
+[[32m  OK  [0m] Started GSSAPI Proxy Daemon.
+[[32m  OK  [0m] Reached target NFS client services.
+[[32m  OK  [0m] Reached target Remote File Systems (Pre).
+[[32m  OK  [0m] Reached target Remote File Systems.
+[    4.462768] cloud-init[1785]: Cloud-init v. 19.3-46.amzn2.0.7 running 'init-local' at Sun, 16 Nov 2025 13:12:25 +0000. Up 4.42 seconds.
+[[32m  OK  [0m] Started Initial cloud-init job (pre-networking).
+[[32m  OK  [0m] Reached target Network (Pre).
+         Starting LSB: Bring up/down networking...
+[    5.537415] ena 0000:00:05.0 eth0: Local page cache is disabled for less than 16 channels
+[[32m  OK  [0m] Started LSB: Bring up/down networking.
+         Starting Initial cloud-init job (metadata service crawler)...
+[[32m  OK  [0m] Reached target Network.
+         Starting containerd container runtime...
+         Starting Postfix Mail Transport Agent...
+[    5.364593] cloud-init[2103]: Cloud-init v. 19.3-46.amzn2.0.7 running 'init' at Sun, 16 Nov 2025 13:12:26 +0000. Up 5.33 seconds.
+[    5.377010] cloud-init[2103]: ci-info: ++++++++++++++++++++++++++++++++++++++Net device info+++++++++++++++++++++++++++++++++++++++
+[    5.379078] cloud-init[2103]: ci-info: +--------+------+-----------------------------+---------------+--------+-------------------+
+[    5.381126] cloud-init[2103]: ci-info: | Device |  Up  |           Address           |      Mask     | Scope  |     Hw-Address    |
+[    5.383092] cloud-init[2103]: ci-info: +--------+------+-----------------------------+---------------+--------+-------------------+
+[    5.385091] cloud-init[2103]: ci-info: |  eth0  | True |          10.0.2.91          | 255.255.255.0 | global | 06:1a:85:9e:40:57 |
+[    5.387048] cloud-init[2103]: ci-info: |  eth0  | True | fe80::41a:85ff:fe9e:4057/64 |       .       |  link  | 06:1a:85:9e:40:57 |
+[    5.389101] cloud-init[2103]: ci-info: |   lo   | True |          127.0.0.1          |   255.0.0.0   |  host  |         .         |
+[    5.391125] cloud-init[2103]: ci-info: |   lo   | True |           ::1/128           |       .       |  host  |         .         |
+[    5.393121] cloud-init[2103]: ci-info: +--------+------+-----------------------------+---------------+--------+-------------------+
+[    5.395130] cloud-init[2103]: ci-info: ++++++++++++++++++++++++++++++Route IPv4 info+++++++++++++++++++++++++++++++
+[    5.398127] cloud-init[2103]: ci-info: +-------+-----------------+----------+-----------------+-----------+-------+
+[    5.399863] cloud-init[2103]: ci-info: | Route |   Destination   | Gateway  |     Genmask     | Interface | Flags |
+[    5.401635] cloud-init[2103]: ci-info: +-------+-----------------+----------+-----------------+-----------+-------+
+[    5.403452] cloud-init[2103]: ci-info: |   0   |     0.0.0.0     | 10.0.2.1 |     0.0.0.0     |    eth0   |   UG  |
+[    5.405270] cloud-init[2103]: ci-info: |   1   |     10.0.2.0    | 0.0.0.0  |  255.255.255.0  |    eth0   |   U   |
+[    5.407056] cloud-init[2103]: ci-info: |   2   | 169.254.169.254 | 0.0.0.0  | 255.255.255.255 |    eth0   |   UH  |
+[    5.408829] cloud-init[2103]: ci-info: +-------+-----------------+----------+-----------------+-----------+-------+
+[    5.410598] cloud-init[2103]: ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+[    5.412139] cloud-init[2103]: ci-info: +-------+-------------+---------+-----------+-------+
+[    5.413654] cloud-init[2103]: ci-info: | Route | Destination | Gateway | Interface | Flags |
+[    5.415202] cloud-init[2103]: ci-info: +-------+-------------+---------+-----------+-------+
+[    5.416693] cloud-init[2103]: ci-info: |   9   |  fe80::/64  |    ::   |    eth0   |   U   |
+[    5.418190] cloud-init[2103]: ci-info: |   11  |    local    |    ::   |    eth0   |   U   |
+[    5.420362] cloud-init[2103]: ci-info: |   12  |  multicast  |    ::   |    eth0   |   U   |
+[    5.421898] cloud-init[2103]: ci-info: +-------+-------------+---------+-----------+-------+
+[[32m  OK  [0m] Started Postfix Mail Transport Agent.
+         Starting Hostname Service...
+[[32m  OK  [0m] Started Hostname Service.
+[[32m  OK  [0m] Started Initial cloud-init job (metadata service crawler).
+         Starting OpenSSH Server Key Generation...
+[[32m  OK  [0m] Reached target Network is Online.
+         Starting Dynamically Generate Message Of The Day...
+         Starting System Logging Service...
+[[32m  OK  [0m] Started amazon-ssm-agent.
+         Starting Notify NFS peers of a restart...
+[[32m  OK  [0m] Reached target Cloud-config availability.
+         Starting Apply the settings specified in cloud-config...
+         Starting Permit User Sessions...
+[[32m  OK  [0m] Started Permit User Sessions.
+[[32m  OK  [0m] Started Serial Getty on ttyS0.
+[[32m  OK  [0m] Started Command Scheduler.
+[[32m  OK  [0m] Started Getty on tty1.
+[[32m  OK  [0m] Reached target Login Prompts.
+[[32m  OK  [0m] Started Notify NFS peers of a restart.
+[[32m  OK  [0m] Started System Logging Service.
+[[32m  OK  [0m] Started OpenSSH Server Key Generation.
+         Starting OpenSSH server daemon...
+[[32m  OK  [0m] Started containerd container runtime.
+[[32m  OK  [0m] Started OpenSSH server daemon.
+[    6.841895] cloud-init[2320]: Cloud-init v. 19.3-46.amzn2.0.7 running 'modules:config' at Sun, 16 Nov 2025 13:12:28 +0000. Up 6.71 seconds.
+[[32m  OK  [0m] Started Apply the settings specified in cloud-config.
+         Starting Execute cloud user/final scripts...
+[    7.403784] cloud-init[2387]: Cloud-init v. 19.3-46.amzn2.0.7 running 'modules:final' at Sun, 16 Nov 2025 13:12:28 +0000. Up 7.34 seconds.
+[    7.419133] cloud-init[2387]: + B64_CLUSTER_CA=LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURCVENDQWUyZ0F3SUJBZ0lJYVJRZkhUSmJsMkV3RFFZSktvWklodmNOQVFFTEJRQXdGVEVUTUJFR0ExVUUKQXhNS2EzVmlaWEp1WlhSbGN6QWVGdzB5TlRFeE1UWXhNakl5TVRWYUZ3MHpOVEV4TVRReE1qSTNNVFZhTUJVeApFekFSQmdOVkJBTVRDbXQxWW1WeWJtVjBaWE13Z2dFaU1BMEdDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLCkFvSUJBUURXYjIzSmpySEZkSDd5OFIzWGRlcGpPSVVmaUVWZEYrMWp2WCtUcHJHRHM5Zkg0WFk0QktaOHZNNkMKQUpBdnFkd2lnejRxOGMxZE9Pb1BnM3l3dk0vKytqNUdqSTlGa0hjMTFYSzlGdmdRUHBLUUpmWHhwTGVINmxZQgpPN3NtTXRXdFVoM1lNWllFSEZDcUNpSlhTQnQya1F3MmVhSDQ3UnM1OWl2aUpIMzZrbFk2WWorL3c0SW5zUzlvCitYT2JsbGEyTjY2V1ZaUUdFbVV5cHFBUmEzVVBrTG8wMTdDM3pPY2RMUFdkVFV6ZzJ5b2VIcFFyZ3FzVnRwVUoKUldPWlZaQWJ6cktpaU1pM1BUKzZRRFhZVUxkL3B4S0VMSCtOQ1dRYURUVmNRaHBKWmpmRWUxV2JGV2MzdndWcwp4MER1NktWTmgzZWx2R01hNVI4cmRISUtLaHhWQWdNQkFBR2pXVEJYTUE0R0ExVWREd0VCL3dRRUF3SUNwREFQCkJnTlZIUk1CQWY4RUJUQURBUUgvTUIwR0ExVWREZ1FXQkJSS3I5bDdkaUQyRjFIa2tjSlE1TXFTR0F5Y3pqQVYKQmdOVkhSRUVEakFNZ2dwcmRXSmxjbTVsZEdWek1BM[2025-11-16T13:12:29.309579]EdDU3FHU0liM0RRRUJDd1VBQTRJQkFRQSsvaUhlbkhFVQpZdWZUUXczbHVGelh5R2o4QmNzYWVTbzJkdUFWZGJrd2ppV1RUbklrUGlLQVhtTmdJcUwxQ29VUFlrRGJGUERVCllHZGwwWEFKYjBxQXVOVXBLSTdPTytQc1JFOGxiS1RkbmdaV0ZWQVBHNDljWWJJZ3hLVGFkek9HaUVrSUI5QUsKdG1HL3pEa040K1R1K3pySDE2OHBkZnBCbnFySzJJa2QwYitsQW52TDMyS044M0NHVnNQUVpvQk1tVUxvdEJIKwpROWh3N1UvSU9kL3d4THhaMkpoS2NIYjdJUUovQmZGVTR4WVd5SGdGc3UvU0NuZ0dZNXdZTllEdVFzaFdPZW9wCnQ5UERVUUZnTVhMOUYzWWhCR3lxVGZjM2ZXbVBpWUJSNXAyQnI1MEZ0V2NVQW5iZXZaZTdjWktudTNhSnNvUXUKQVhYUVZkOGFkNDcrCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K
+[    7.441677] cloud-init[2387]: + API_SERVER_URL=https://558FB0F06A6D6CBD102CE1A1D8A9515B.gr7.eu-west-1.eks.amazonaws.com
+[    7.443724] cloud-init[2387]: + K8S_CLUSTER_DNS_IP=172.20.0.10
+[    7.444943] cloud-init[2387]: + /etc/eks/bootstrap.sh my-eks-cluster --kubelet-extra-args '--node-labels=eks.amazonaws.com/nodegroup-image=ami-047a86876f9757e82,eks.amazonaws.com/capacityType=ON_DEMAND,eks.amazonaws.com/nodegroup=my-eks-cluster-node-group --max-pods=4' --b64-cluster-ca LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURCVENDQWUyZ0F3SUJBZ0lJYVJRZkhUSmJsMkV3RFFZSktvWklodmNOQVFFTEJRQXdGVEVUTUJFR0ExVUUKQXhNS2EzVmlaWEp1WlhSbGN6QWVGdzB5TlRFeE1UWXhNakl5TVRWYUZ3MHpOVEV4TVRReE1qSTNNVFZhTUJVeApFekFSQmdOVkJBTVRDbXQxWW1WeWJtVjBaWE13Z2dFaU1BMEdDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLCkFvSUJBUURXYjIzSmpySEZkSDd5OFIzWGRlcGpPSVVmaUVWZEYrMWp2WCtUcHJHRHM5Zkg0WFk0QktaOHZNNkMKQUpBdnFkd2lnejRxOGMxZE9Pb1BnM3l3dk0vKytqNUdqSTlGa0hjMTFYSzlGdmdRUHBLUUpmWHhwTGVINmxZQgpPN3NtTXRXdFVoM1lNWllFSEZDcUNpSlhTQnQya1F3MmVhSDQ3UnM1OWl2aUpIMzZrbFk2WWorL3c0SW5zUzlvCitYT2JsbGEyTjY2V1ZaUUdFbVV5cHFBUmEzVVBrTG8wMTdDM3pPY2RMUFdkVFV6ZzJ5b2VIcFFyZ3FzVnRwVUoKUldPWlZaQWJ6cktpaU1pM1BUKzZRRFhZVUxkL3B4S0VMSCtOQ1dRYURUVmNRa[2025-11-16T13:12:29.409602]HBKWmpmRWUxV2JGV2MzdndWcwp4MER1NktWTmgzZWx2R01hNVI4cmRISUtLaHhWQWdNQkFBR2pXVEJYTUE0R0ExVWREd0VCL3dRRUF3SUNwREFQCkJnTlZIUk1CQWY4RUJUQURBUUgvTUIwR0ExVWREZ1FXQkJSS3I5bDdkaUQyRjFIa2tjSlE1TXFTR0F5Y3pqQVYKQmdOVkhSRUVEakFNZ2dwcmRXSmxjbTVsZEdWek1BMEdDU3FHU0liM0RRRUJDd1VBQTRJQkFRQSsvaUhlbkhFVQpZdWZUUXczbHVGelh5R2o4QmNzYWVTbzJkdUFWZGJrd2ppV1RUbklrUGlLQVhtTmdJcUwxQ29VUFlrRGJGUERVCllHZGwwWEFKYjBxQXVOVXBLSTdPTytQc1JFOGxiS1RkbmdaV0ZWQVBHNDljWWJJZ3hLVGFkek9HaUVrSUI5QUsKdG1HL3pEa040K1R1K3pySDE2OHBkZnBCbnFySzJJa2QwYitsQW52TDMyS044M0NHVnNQUVpvQk1tVUxvdEJIKwpROWh3N1UvSU9kL3d4THhaMkpoS2NIYjdJUUovQmZGVTR4WVd5SGdGc3UvU0NuZ0dZNXdZTllEdVFzaFdPZW9wCnQ5UERVUUZnTVhMOUYzWWhCR3lxVGZjM2ZXbVBpWUJSNXAyQnI1MEZ0V2NVQW5iZXZaZTdjWktudTNhSnNvUXUKQVhYUVZkOGFkNDcrCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K --apiserver-endpoint https://558FB0F06A6D6CBD102CE1A1D8A9515B.gr7.eu-west-1.eks.amazonaws.com --dns-cluster-ip 172.20.0.10 --use-max-pods false
+[    7.472804] cloud-init[2387]: 2025-11-16T13:12:28+0000 [eks-bootstrap] INFO: starting...
+[    7.474816] cloud-init[2387]: 2025-11-16T13:12:28+0000 [eks-bootstrap] INFO: --kubelet-extra-args='--node-labels=eks.amazonaws.com/nodegroup-image=ami-047a86876f9757e82,eks.amazonaws.com/capacityType=ON_DEMAND,eks.amazonaws.com/nodegroup=my-eks-cluster-node-group --max-pods=4'
+[    7.478942] cloud-init[2387]: 2025-11-16T13:12:28+0000 [eks-bootstrap] INFO: --b64-cluster-ca='LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURCVENDQWUyZ0F3SUJBZ0lJYVJRZkhUSmJsMkV3RFFZSktvWklodmNOQVFFTEJRQXdGVEVUTUJFR0ExVUUKQXhNS2EzVmlaWEp1WlhSbGN6QWVGdzB5TlRFeE1UWXhNakl5TVRWYUZ3MHpOVEV4TVRReE1qSTNNVFZhTUJVeApFekFSQmdOVkJBTVRDbXQxWW1WeWJtVjBaWE13Z2dFaU1BMEdDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLCkFvSUJBUURXYjIzSmpySEZkSDd5OFIzWGRlcGpPSVVmaUVWZEYrMWp2WCtUcHJHRHM5Zkg0WFk0QktaOHZNNkMKQUpBdnFkd2lnejRxOGMxZE9Pb1BnM3l3dk0vKytqNUdqSTlGa0hjMTFYSzlGdmdRUHBLUUpmWHhwTGVINmxZQgpPN3NtTXRXdFVoM1lNWllFSEZDcUNpSlhTQnQya1F3MmVhSDQ3UnM1OWl2aUpIMzZrbFk2WWorL3c0SW5zUzlvCitYT2JsbGEyTjY2V1ZaUUdFbVV5cHFBUmEzVVBrTG8wMTdDM3pPY2RMUFdkVFV6ZzJ5b2VIcFFyZ3FzVnRwVUoKUldPWlZaQWJ6cktpaU1pM1BUKzZRRFhZVUxkL3B4S0VMSCtOQ1dRYURUVmNRaHBKWmpmRWUxV2JGV2MzdndWcwp4MER1NktWTmgzZWx2R01hNVI4cmRISUtLaHhWQWdNQkFBR2pXVEJYTUE0R0ExVWREd0VCL3dRRUF3SUNwREFQCkJnTlZIUk1CQWY4RUJUQURBUUgvTUIwR0ExVWREZ1FXQkJSS3I5bDdkaUQyRjFIa2tjSlE1TXFTR0F5Y[2025-11-16T13:12:29.409732]3pqQVYKQmdOVkhSRUVEakFNZ2dwcmRXSmxjbTVsZEdWek1BMEdDU3FHU0liM0RRRUJDd1VBQTRJQkFRQSsvaUhlbkhFVQpZdWZUUXczbHVGelh5R2o4QmNzYWVTbzJkdUFWZGJrd2ppV1RUbklrUGlLQVhtTmdJcUwxQ29VUFlrRGJGUERVCllHZGwwWEFKYjBxQXVOVXBLSTdPTytQc1JFOGxiS1RkbmdaV0ZWQVBHNDljWWJJZ3hLVGFkek9HaUVrSUI5QUsKdG1HL3pEa040K1R1K3pySDE2OHBkZnBCbnFySzJJa2QwYitsQW52TDMyS044M0NHVnNQUVpvQk1tVUxvdEJIKwpROWh3N1UvSU9kL3d4THhaMkpoS2NIYjdJUUovQmZGVTR4WVd5SGdGc3UvU0NuZ0dZNXdZTllEdVFzaFdPZW9wCnQ5UERVUUZnTVhMOUYzWWhCR3lxVGZjM2ZXbVBpWUJSNXAyQnI1MEZ0V2NVQW5iZXZaZTdjWktudTNhSnNvUXUKQVhYUVZkOGFkNDcrCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K'
+[    7.501771] cloud-init[2387]: 2025-11-16T13:12:28+0000 [eks-bootstrap] INFO: --apiserver-endpoint='https://558FB0F06A6D6CBD102CE1A1D8A9515B.gr7.eu-west-1.eks.amazonaws.com'
+[    7.504585] cloud-init[2387]: 2025-11-16T13:12:28+0000 [eks-bootstrap] INFO: --dns-cluster-ip='172.20.0.10'
+[    7.506448] cloud-init[2387]: 2025-11-16T13:12:28+0000 [eks-bootstrap] INFO: --use-max-pods='false'
+[    8.158273] cloud-init[2387]: 2025-11-16T13:12:29+0000 [eks-bootstrap] INFO: Using kubelet version 1.29.15
+[    8.165019] cloud-init[2387]: 2025-11-16T13:12:29+0000 [eks-bootstrap] INFO: Using containerd as the container runtime
+[    8.230307] cloud-init[2387]: Created symlink from /etc/systemd/system/multi-user.target.wants/sys-fs-bpf.mount to /etc/systemd/system/sys-fs-bpf.mount.
+         Mounting BPF mounts...
+[[32m  OK  [0m] Mounted BPF mounts.
+[    8.337131] cloud-init[2387]: 2025-11-16T13:12:29+0000 [eks-bootstrap] INFO: Using IP family: ipv4
+[    8.438803] cloud-init[2387]: ++ imds /latest/meta-data/instance-id
+[    8.450062] cloud-init[2387]: + INSTANCE_ID=i-064d98a8722fdf9a1
+[    8.451344] cloud-init[2387]: ++ imds /latest/meta-data/placement/region
+[    8.461591] cloud-init[2387]: + REGION=eu-west-1
+[    8.462649] cloud-init[2387]: + PRIVATE_DNS_NAME_MAX_ATTEMPTS=20
+[    8.463893] cloud-init[2387]: + PRIVATE_DNS_NAME_ATTEMPT_INTERVAL=6
+[    8.465123] cloud-init[2387]: + log 'will make up to 20 attempt(s) every 6 second(s)'
+[    8.466682] cloud-init[2387]: ++ date +%Y-%m-%dT%H:%M:%S%z
+[    8.467757] cloud-init[2387]: + echo 2025-11-16T13:12:29+0000 '[private-dns-name]' 'will make up to 20 attempt(s) every 6 second(s)'
+[    8.469854] cloud-init[2387]: 2025-11-16T13:12:29+0000 [private-dns-name] will make up to 20 attempt(s) every 6 second(s)
+[    8.471727] cloud-init[2387]: + ATTEMPT=0
+[    8.472699] cloud-init[2387]: + true
+[    8.473495] cloud-init[2387]: ++ jq -r '.Reservations[].Instances[].PrivateDnsName'
+[    8.474894] cloud-init[2387]: ++ aws ec2 describe-instances --region eu-west-1 --instance-ids i-064d98a8722fdf9a1
+
+Amazon Linux 2
+Kernel 5.10.245-241.978.amzn2.x86_64 on an x86_64
+
+ip-10-0-2-91 login: [  191.909082] cloud-init[2387]: Connect timeout on endpoint URL: "https://ec2.eu-west-1.amazonaws.com/"
+[  192.079092] cloud-init[2387]: + PRIVATE_DNS_NAME=
+[  192.079357] cloud-init[2387]: + '[' '!' '' = '' ']'
+[  192.079791] cloud-init[2387]: + '[' 0 -ge 20 ']'
+[  192.079950] cloud-init[2387]: + ATTEMPT=1
+[  192.080348] cloud-init[2387]: + log 'WARN: PrivateDnsName is not available, waiting for 6 seconds...'
+[  192.083771] cloud-init[2387]: ++ date +%Y-%m-%dT%H:%M:%S%z
+[  192.085345] cloud-init[2387]: + echo 2025-11-16T13:15:33+0000 '[private-dns-name]' 'WARN: PrivateDnsName is not available, waiting for 6 seconds...'
+[  192.085910] cloud-init[2387]: 2025-11-16T13:15:33+0000 [private-dns-name] WARN: PrivateDnsName is not available, waiting for 6 seconds...
+[  192.086244] cloud-init[2387]: + sleep 6
+[  198.092426] cloud-init[2387]: + true
+[  198.093391] cloud-init[2387]: ++ jq -r '.Reservations[].Instances[].PrivateDnsName'
+[  198.094981] cloud-init[2387]: ++ aws ec2 describe-instances --region eu-west-1 --instance-ids i-064d98a8722fdf9a1
+2025/11/16 13:16:47Z: SSM Agent unable to acquire credentials: <error>unexpected error getting instance profile role credentials or calling UpdateInstanceInformation. Skipping default host management fallback: retrieved credentials failed to report to ssm. Error: RequestError: send request failed</error>
+	2025-11-16T13:18:46+00:00
