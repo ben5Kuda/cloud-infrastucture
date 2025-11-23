@@ -79,24 +79,6 @@ data "azurerm_kubernetes_cluster" "aks_data" {
   resource_group_name = azurerm_resource_group.rg.name
   depends_on          = [azurerm_kubernetes_cluster.aks]
 }
-
-# Kubernetes provider (explicit auth using AKS kube_config client cert/key)
-provider "kubernetes" {
-  host                   = data.azurerm_kubernetes_cluster.aks_data.kube_config[0].host
-  client_certificate     = base64decode(data.azurerm_kubernetes_cluster.aks_data.kube_config[0].client_certificate)
-  client_key             = base64decode(data.azurerm_kubernetes_cluster.aks_data.kube_config[0].client_key)
-  cluster_ca_certificate = base64decode(data.azurerm_kubernetes_cluster.aks_data.kube_config[0].cluster_ca_certificate)
-}
-
-provider "helm" {
-  kubernetes {
-    host                   = data.azurerm_kubernetes_cluster.aks_data.kube_config[0].host
-    client_certificate     = base64decode(data.azurerm_kubernetes_cluster.aks_data.kube_config[0].client_certificate)
-    client_key             = base64decode(data.azurerm_kubernetes_cluster.aks_data.kube_config[0].client_key)
-    cluster_ca_certificate = base64decode(data.azurerm_kubernetes_cluster.aks_data.kube_config[0].cluster_ca_certificate)
-  }
-}
-
 # ----------------------------
 # Helm Releases
 # ----------------------------
