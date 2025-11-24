@@ -163,3 +163,59 @@ resource "azurerm_linux_virtual_machine" "minion_host" {
 
   tags = { role = "docker-minion-host" }
 }
+
+# Secondary master public IP
+resource "azurerm_public_ip" "master2_pip" {
+  name                = "salt-master2-pip"
+  location            = azurerm_resource_group.rg.location
+  resource_group_name = azurerm_resource_group.rg.name
+  allocation_method   = "Static"
+  sku                 = "Standard"
+}
+
+# Secondary master NIC
+resource "azurerm_network_interface" "master2_nic" {
+  name                = "master2-nic"
+  location            = azurerm_resource_group.rg.location
+  resource_group_name = azurerm_resource_group.rg.name
+
+  ip_configuration {
+    name                          = "internal"
+    subnet_id                     = azurerm_subnet.subnet.id
+    private_ip_address_allocation = "Dynamic"
+    public_ip_address_id          = azurerm_public_ip.master2_pip.id
+  }
+}
+
+# Secondary master VM
+resource "azurerm_linux_virtual_machine" "master2" {
+  name                = "salt-master-backup"
+  resource_group_name = azurerm_resource_group.rg.name
+  location            = azurerm_resource_group.rg.location
+  size                = var.master_vm_size
+  admin_username      = var.admin_username
+  network_interface_ids = [azurerm_network_interface.master2_nic.id]
+
+  admin_ssh_key {
+    username   = var.admin_username
+    public_key = file(var.ssh_public_key_path)
+  }
+
+  os_disk {
+    caching              = "ReadWrite"
+    storage_account_type = "Standard_LRS"
+    disk_size_gb         = 30
+  }
+
+  source_image_reference {
+    publisher = "Canonical"
+    offer     = "0001-com-ubuntu-server-jammy"
+    sku       = "22_04-lts"
+    version   = "latest"
+  }
+
+  # reuse the same cloud-init you used for the main master
+  custom_data = base64encode(file("${path.module}/salt-master-cloudinit.tpl"))
+
+  tags = { role = "salt-master-backup" }
+}
